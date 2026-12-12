@@ -92,7 +92,8 @@ Dashboard features include:
 - Candidate Experience Analysis
 - Shortlisting Status
 
-  ![Uploading image.png…]()
+  <img width="1343" height="734" alt="image" src="https://github.com/user-attachments/assets/5a3c7404-031c-4862-a31e-0f5e61ab7834" />
+
 
 
 Interactive slicers allow users to filter the dashboard based on education level, years of experience, and shortlisting status.
